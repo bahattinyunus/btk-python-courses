@@ -103,3 +103,7 @@ Bu proje açık kaynaklıdır ve her türlü katkıya açıktır! Hata bulursan�
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/arch-yunus)
 
 </div>
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
