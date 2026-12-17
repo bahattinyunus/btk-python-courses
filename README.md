@@ -44,7 +44,7 @@ Depo içerisinde aşağıdaki başlıklar altında toplanmış örnekler ve proj
 | **🔎 Hata Yönetimi** | `try-except` blokları ile güvenli kod yazımı |
 | **🧠 OOP (NTP)** | Class, Object, Inheritance, Polymorphism kavramları |
 | **📊 Veri Bilimi Giriş** | `NumPy` ve `Pandas` ile veri manipülasyonu |
-| **� Veri Görselleştirme** | `Matplotlib` ve `Seaborn` ile grafik çizimleri |
+| **• Veri Görselleştirme** | `Matplotlib` ve `Seaborn` ile grafik çizimleri |
 | **🌐 Web & API** | Temel API istekleri ve Web scraping örnekleri |
 
 ---
