@@ -1,17 +1,14 @@
 <div align="center">
 
-![BTK Python Course Projects Banner](assets/banner.png)
-
 # 🐍 BTK Akademi - Python Eğitim Projeleri
 
 [![Python](https://img.shields.io/badge/Python-3.10%2B-blue?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![BTK Akademi](https://img.shields.io/badge/BTK_Akademi-Certified-red?style=for-the-badge)](https://www.btkakademi.gov.tr/)
 [![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
-[![Maintenance](https://img.shields.io/badge/Maintained%3F-yes-brightgreen.svg?style=for-the-badge)](https://github.com/bahattinyunus/btk-python-course-projects/graphs/commit-activity)
 
 *Bu depo, BTK Akademi eğitim serüvenimin kodlara dökülmüş halidir.*
 
-[Projeleri Keşfet](#-içerik) • [Nasıl Kullanılır?](#-kurulum) • [İletişim](#-iletişim)
+[Projeleri Keşfet](#-içerik) • [Nasıl Kullanılır?](#-kurulum) • [Katkıda Bulunma](#-katkıda-bulunma)
 
 </div>
 
@@ -19,11 +16,12 @@
 
 ## 🌟 Proje Hakkında
 
-Bu GitHub deposu, **[BTK Akademi](https://www.btkakademi.gov.tr/)** platformunda tamamladığım **"Python ile Programlamaya Giriş"** ve ileri seviye **"Python"** eğitimleri boyunca geliştirdiğim kodları, mini projeleri ve notları içermektedir. 
+Bu GitHub deposu, **[BTK Akademi](https://www.btkakademi.gov.tr/)** platformunda tamamladığım **"Python ile Programlamaya Giriş"** ve ileri seviye **"Python"** eğitimleri boyunca geliştirdiğim kodları, mini projeleri ve notları içeren bir öğrenme arşividir.
 
-Sadece bir kod arşivi değil, aynı zamanda Python öğrenme yolculuğumun bir **seyir defteridir**. 🚀
+Depo zaman içinde yeni örnekler ve projelerle genişletilecektir. Mevcut içerik, proje kimliğini destekleyen varlıklar ve başlangıç dokümantasyonundan oluşmaktadır.
 
 ### 🎯 Hedefler
+
 - **Temel Atma:** Python sözdizimi ve temel kavramları pekiştirmek.
 - **Pratik Yapma:** Gerçek hayat senaryolarına uygun mini projeler geliştirmek.
 - **Portföy:** Öğrenilen bilgileri somut çıktılara dönüştürerek sergilemek.
@@ -33,74 +31,51 @@ Sadece bir kod arşivi değil, aynı zamanda Python öğrenme yolculuğumun bir 
 
 ## 📁 İçerik
 
-Depo içerisinde aşağıdaki başlıklar altında toplanmış örnekler ve projeler bulunmaktadır:
-
-| Konu Başlığı | Açıklama |
+| Yol | Açıklama |
 | :--- | :--- |
-| **📦 Temel Uygulamalar** | Değişkenler, Veri Tipleri, Operatörler |
-| **🔄 Kontrol Yapıları** | `if-else`, `for`, `while` döngüleri ile algoritmalar |
-| **🧮 Fonksiyonlar** | Modüler kodlama, `lambda`, `map`, `filter` kullanımı |
-| **📚 Dosya İşlemleri** | `.txt`, `.csv`, `.json` okuma ve yazma işlemleri |
-| **🔎 Hata Yönetimi** | `try-except` blokları ile güvenli kod yazımı |
-| **🧠 OOP (NTP)** | Class, Object, Inheritance, Polymorphism kavramları |
-| **📊 Veri Bilimi Giriş** | `NumPy` ve `Pandas` ile veri manipülasyonu |
-| **• Veri Görselleştirme** | `Matplotlib` ve `Seaborn` ile grafik çizimleri |
-| **🌐 Web & API** | Temel API istekleri ve Web scraping örnekleri |
+| `README.md` | Projenin amacı, kurulum ve katkı bilgileri |
+| `assets/` | Depo kimliği için kullanılan görsel varlıklar |
+
+Python örnekleri ve eğitim projeleri eklendikçe bu tablo güncellenecektir.
 
 ---
 
 ## 🚀 Neden Python?
 
-Eğer neden Python seçtiğimi merak ediyorsanız;
-
-> *"Talk is cheap. Show me the code."* – **Linus Torvalds**
-
-Python, sadeliği ve gücü birleştiren mükemmel bir dildir. Veri biliminden web geliştirmeye, yapay zekadan otomasyona kadar sınır tanımaz bir ekosisteme sahiptir.
-
-### ⚡ Öne Çıkan Özellikler
-*   **Kolay Okunabilirlik:** İngilizceye yakın, temiz sözdizimi.
-*   **Devasa Topluluk:** Karşılaştığınız her hatanın bir çözümü muhtemelen forumlarda var.
-*   **Zengin Kütüphaneler:** "Bunun için bir kütüphane var mı?" sorusunun cevabı genellikle "Evet".
+Python; okunabilir sözdizimi, geniş standart kütüphanesi ve zengin ekosistemi sayesinde öğrenme ve prototipleme için güçlü bir dildir. Veri biliminden web geliştirmeye, yapay zekâdan otomasyona kadar pek çok alanda kullanılabilir.
 
 ---
 
 ## 🛠 Kurulum
 
-Bu projeleri kendi bilgisayarınızda çalıştırmak için:
+Depoyu kendi bilgisayarınıza almak için:
 
-1.  Repo'yu klonlayın:
-    ```bash
-    git clone https://github.com/bahattinyunus/btk-python-course-projects.git
-    ```
-2.  Proje dizinine gidin:
-    ```bash
-    cd btk-python-course-projects
-    ```
-3.  (Varsa) Gerekli kütüphaneleri yükleyin:
-    ```bash
-    pip install -r requirements.txt
-    ```
+```bash
+git clone https://github.com/bahattinyunus/btk-python-learning-projects.git
+cd btk-python-learning-projects
+```
+
+Şu anda harici bir Python bağımlılığı bulunmadığı için ayrıca `requirements.txt` kurulumu gerekmemektedir. Yeni bağımlılıklar eklendiğinde kurulum yönergeleri bu bölüme eklenecektir.
 
 ---
 
 ## 🤝 Katkıda Bulunma
 
-Bu proje açık kaynaklıdır ve her türlü katkıya açıktır! Hata bulursanız veya ekleme yapmak isterseniz lütfen `Pull Request` gönderin.
+Hata bulursanız veya yeni bir eğitim örneği eklemek isterseniz Pull Request gönderebilirsiniz:
 
-1.  Bu repoyu **Fork** edin.
-2.  Yeni bir **Branch** oluşturun (`git checkout -b ozellik/YeniOzellik`).
-3.  Değişikliklerinizi **Commit** edin (`git commit -m 'Yeni özellik eklendi'`).
-4.  Branch'inizi **Push** edin (`git push origin ozellik/YeniOzellik`).
-5.  Bir **Pull Request** oluşturun.
+1. Bu repoyu **Fork** edin.
+2. Yeni bir branch oluşturun (`git checkout -b ozellik/yeni-ornek`).
+3. Değişikliklerinizi commit edin (`git commit -m "Yeni Python örneği ekle"`).
+4. Branch'inizi push edin (`git push origin ozellik/yeni-ornek`).
+5. Bir Pull Request oluşturun.
 
 ---
 
 <div align="center">
 
-*Bu proje [BTK Akademi](https://www.btkakademi.gov.tr/) katkılarıyla hazırlanmıştır.* ❤️
+*Bu proje [BTK Akademi](https://www.btkakademi.gov.tr/) eğitimleri kapsamında hazırlanmıştır.*
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bahattinyunus/)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/arch-yunus)
+[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bahattinyunus)
 
 </div>
 
@@ -108,7 +83,7 @@ Bu proje açık kaynaklıdır ve her türlü katkıya açıktır! Hata bulursan�
 
 <!-- ARAT-DYNAMICS-BRAND -->
 <div align="center">
-<img src="./assets/arat-dynamics-footer.svg" width="100%" alt="btk-python-courses — Arat Dynamics" />
+<img src="./assets/arat-dynamics-footer.svg" width="100%" alt="BTK Python eğitim projeleri — Arat Dynamics" />
 <br/>
 <sub><a href="https://github.com/ARAT-DYNAMICS"><strong>Arat Dynamics</strong></a> · <a href="https://github.com/bahattinyunus"><strong>Bahattin Yunus ÇETİN</strong></a> · Building What Comes Next · <a href="#readme">↑ Başa Dön</a></sub>
 </div>
